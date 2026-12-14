@@ -1,0 +1,10 @@
+Debug/
+Release/
+.launches/
+*.obj
+*.out
+*.map
+*.d
+*.pp
+*.tmp
+.DS_Store
