@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="270" viewBox="0 0 1080 270" role="img" aria-labelledby="title desc">
+<title id="title">Autonomous robotic vacuum</title>
+<desc id="desc">A schematic shows the robot following a back-and-forth path across a rectangular floor.</desc>
+<defs>
+  <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#345064"/></pattern>
+  <linearGradient id="bg"><stop stop-color="#0c1826"/><stop offset="1" stop-color="#142b3c"/></linearGradient>
+</defs>
+<rect width="1080" height="270" rx="18" fill="url(#bg)"/>
+<rect x="570" width="510" height="270" fill="url(#dots)"/>
+<g font-family="Arial,Helvetica,sans-serif">
+  <text x="45" y="51" fill="#69e4ca" font-size="16" font-weight="700" letter-spacing="3">UT DALLAS  /  EE 4370 · CE 4370</text>
+  <text x="43" y="121" fill="#f3f8fc" font-weight="700" font-size="57" letter-spacing="-1.5">Autonomous</text>
+  <text x="43" y="177" fill="#f3f8fc" font-weight="700" font-size="57" letter-spacing="-1.5">robotic vacuum</text>
+  <text x="46" y="230" fill="#b9cedc" font-size="21">TI-RSLK MAX   /   MSP432P401R   /   Embedded C</text>
+</g>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="626" y="29" width="415" height="212" rx="10" stroke="#7192a6" stroke-width="2"/>
+  <path d="M656 208V83a24 24 0 0 1 48 0v104a24 24 0 0 0 48 0V83a24 24 0 0 1 48 0v104a24 24 0 0 0 48 0V83a24 24 0 0 1 48 0v63" stroke="#66e5cb" stroke-width="5"/>
+  <path d="M896 146v41a24 24 0 0 0 48 0V83a24 24 0 0 1 48 0v125" stroke="#859eae" stroke-dasharray="5 9" stroke-width="4"/>
+  <path d="M648 145l8-9 8 9m32-9 8 9 8-9m32 9 8-9 8 9m32-9 8 9 8-9m32 9 8-9 8 9" stroke="#66e5cb" stroke-width="3"/>
+  <circle cx="656" cy="208" r="7" fill="#66e5cb" stroke="#132636" stroke-width="3"/>
+  <rect x="985" y="201" width="14" height="14" fill="#ffb463" stroke="#132636" stroke-width="3"/>
+</g>
+<g transform="translate(896 146)">
+  <circle r="36" fill="#101d2e" stroke="#e8f5fa" stroke-width="2"/>
+  <path d="M-26 21Q0 43 26 21" stroke="#ffb463" fill="none" stroke-width="5"/>
+  <rect x="-19" y="-22" width="38" height="40" rx="4" fill="#d64743"/>
+  <rect x="-10" y="-12" width="20" height="20" rx="2" fill="#162432"/>
+  <path d="M-16-16v32M16-16v32" stroke="#ffe7bf" stroke-width="2" stroke-dasharray="2 4"/>
+  <path d="M-32-12v24M32-12v24" stroke="#a1bac9" stroke-width="9"/>
+  <circle cy="-17" r="2.5" fill="#6ffddc"/>
+</g>
+</svg>
